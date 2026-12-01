@@ -95,7 +95,7 @@
     "cpd",
     "srv"
    ],
-   "vuelta_s": 19,
+   "vuelta_s": 14,
    "repuesto": [
     "pc-suc1",
     "suc1",
@@ -146,7 +146,7 @@
    "a": "admin",
    "paso": false,
    "esperado": false,
-   "respuesta": "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2085ms"
+   "respuesta": "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2087ms"
   },
   {
    "de": "pc-suc2",
@@ -167,14 +167,14 @@
    "a": "admin",
    "paso": true,
    "esperado": true,
-   "respuesta": "rtt min/avg/max/mdev = 0.051/0.057/0.063/0.005 ms"
+   "respuesta": "rtt min/avg/max/mdev = 0.050/0.063/0.070/0.009 ms"
   },
   {
    "de": "srv",
    "a": "admin",
    "paso": true,
    "esperado": true,
-   "respuesta": "rtt min/avg/max/mdev = 0.060/0.068/0.075/0.006 ms"
+   "respuesta": "rtt min/avg/max/mdev = 0.066/0.073/0.081/0.006 ms"
   }
  ],
  "ataques": [
@@ -277,7 +277,7 @@
    "puerto": null,
    "paso": false,
    "esperado": false,
-   "detalle": "3 packets transmitted, 0 received, +1 errors, 100% packet loss, time 2086ms"
+   "detalle": "3 packets transmitted, 0 received, +1 errors, 100% packet loss, time 2087ms"
   },
   {
    "intento": "cajeros → pc-suc1",
@@ -298,8 +298,8 @@
    "detalle": "3 packets transmitted, 0 received, 100% packet loss, time 2047ms"
   }
  ],
- "convergencia_s": 17,
- "fecha": "2026-11-23T22:34:02Z",
+ "convergencia_s": 19,
+ "fecha": "2026-12-01T00:02:26Z",
  "commit": "2932177",
  "resultado": "pasa"
 }
