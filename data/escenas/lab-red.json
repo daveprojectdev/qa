@@ -95,7 +95,7 @@
     "cpd",
     "srv"
    ],
-   "vuelta_s": 14,
+   "vuelta_s": 18,
    "repuesto": [
     "pc-suc1",
     "suc1",
@@ -129,7 +129,7 @@
     "nube",
     "web"
    ],
-   "vuelta_s": 11,
+   "vuelta_s": 10,
    "repuesto": [
     "pc-suc1",
     "suc1",
@@ -146,35 +146,35 @@
    "a": "admin",
    "paso": false,
    "esperado": false,
-   "respuesta": "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2083ms"
+   "respuesta": "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2076ms"
   },
   {
    "de": "pc-suc2",
    "a": "admin",
    "paso": false,
    "esperado": false,
-   "respuesta": "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2082ms"
+   "respuesta": "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2076ms"
   },
   {
    "de": "web",
    "a": "admin",
    "paso": false,
    "esperado": false,
-   "respuesta": "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2081ms"
+   "respuesta": "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2076ms"
   },
   {
    "de": "pc-sede",
    "a": "admin",
    "paso": true,
    "esperado": true,
-   "respuesta": "rtt min/avg/max/mdev = 0.062/0.065/0.072/0.004 ms"
+   "respuesta": "rtt min/avg/max/mdev = 0.055/0.059/0.063/0.003 ms"
   },
   {
    "de": "srv",
    "a": "admin",
    "paso": true,
    "esperado": true,
-   "respuesta": "rtt min/avg/max/mdev = 0.075/0.077/0.080/0.002 ms"
+   "respuesta": "rtt min/avg/max/mdev = 0.063/0.075/0.092/0.012 ms"
   }
  ],
  "ataques": [
@@ -185,7 +185,7 @@
    "puerto": null,
    "paso": false,
    "esperado": false,
-   "detalle": "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2087ms"
+   "detalle": "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2063ms"
   },
   {
    "intento": "llegar a una computadora de la sucursal 1",
@@ -194,7 +194,7 @@
    "puerto": null,
    "paso": false,
    "esperado": false,
-   "detalle": "3 packets transmitted, 0 received, 100% packet loss, time 2082ms"
+   "detalle": "3 packets transmitted, 0 received, 100% packet loss, time 2077ms"
   },
   {
    "intento": "hacer ping a los servidores",
@@ -203,7 +203,7 @@
    "puerto": null,
    "paso": false,
    "esperado": false,
-   "detalle": "3 packets transmitted, 0 received, 100% packet loss, time 2042ms"
+   "detalle": "3 packets transmitted, 0 received, 100% packet loss, time 2037ms"
   },
   {
    "intento": "abrir el puerto 80 de los servidores",
@@ -277,7 +277,7 @@
    "puerto": null,
    "paso": false,
    "esperado": false,
-   "detalle": "3 packets transmitted, 0 received, +1 errors, 100% packet loss, time 2082ms"
+   "detalle": "3 packets transmitted, 0 received, +1 errors, 100% packet loss, time 2077ms"
   },
   {
    "intento": "cajeros → pc-suc1",
@@ -286,7 +286,7 @@
    "puerto": null,
    "paso": false,
    "esperado": false,
-   "detalle": "3 packets transmitted, 0 received, 100% packet loss, time 2042ms"
+   "detalle": "3 packets transmitted, 0 received, 100% packet loss, time 2037ms"
   },
   {
    "intento": "pc-suc1 → cajeros",
@@ -295,11 +295,11 @@
    "puerto": null,
    "paso": false,
    "esperado": false,
-   "detalle": "3 packets transmitted, 0 received, 100% packet loss, time 2043ms"
+   "detalle": "3 packets transmitted, 0 received, 100% packet loss, time 2038ms"
   }
  ],
- "convergencia_s": 18,
- "fecha": "2026-12-15T08:31:08Z",
+ "convergencia_s": 20,
+ "fecha": "2026-12-21T20:12:15Z",
  "commit": "2932177",
  "resultado": "pasa"
 }
